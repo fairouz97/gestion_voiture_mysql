@@ -61,23 +61,15 @@ def recuperer_voitures():
     connexion = connecter_db()
     curseur = connexion.cursor()
 
-    curseur.execute("SELECT * FROM voiture")
+    sql = "SELECT * FROM voiture"
+    curseur.execute(sql)
+
     resultats = curseur.fetchall()
-
-    liste_voitures = []
-
-    for ligne in resultats:
-        voiture = Voiture(
-            id=ligne[0],
-            marque=ligne[1],
-            modele=ligne[2],
-            annee=ligne[3],
-            prix=ligne[4]
-        )
-        liste_voitures.append(voiture)
 
     curseur.close()
     connexion.close()
+
+    return resultats
 def modifier_voiture(voiture):
     connexion = connecter_db()
     curseur = connexion.cursor()
