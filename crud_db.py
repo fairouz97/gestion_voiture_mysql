@@ -78,3 +78,21 @@ def recuperer_voitures():
 
     curseur.close()
     connexion.close()
+def modifier_voiture(voiture):
+    connexion = connecter_db()
+    curseur = connexion.cursor()
+
+    requete = """
+        UPDATE voiture
+        SET marque = %s, modele = %s, annee = %s, prix = %s
+        WHERE id = %s
+    """
+    valeurs = (voiture.marque, voiture.modele, voiture.annee, voiture.prix, voiture.id)
+
+    curseur.execute(requete, valeurs)
+    connexion.commit()
+
+    print("Voiture modifiée")
+
+    curseur.close()
+    connexion.close()
