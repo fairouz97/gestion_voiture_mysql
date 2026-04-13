@@ -3,16 +3,16 @@
 Nom : Fairouz Sadoun 
 
 ## Description
-Dans cet atelier, j’ai créé une application en Python qui permet de gérer des voitures en utilisant une base de données MySQL. Le programme permet de faire différentes opérations comme ajouter, supprimer, modifier et afficher des voitures.
+Dans cet atelier, j’ai créé une application Python qui permet de gérer une base de données MySQL contenant des voitures.
 
 ## Fonctionnalités
-_Ajouter une voiture dans la base de données
-_Supprimer une voiture
-_Modifier les informations d’une voiture
-_Afficher la liste des voitures
+- Ajouter une voiture
+- Afficher la liste des voitures
+- Modifier une voiture
+- Supprimer une voiture
 
 ## Outils utilisés
-_Python
-_MySQL
-_PyCharm
-_Git et GitHub
+- Python
+- MySQL
+- PyCharm
+- Git et GitHub
