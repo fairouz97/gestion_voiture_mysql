@@ -1,6 +1,8 @@
-from crud_db import connecter_db
+from voiture import Voiture
+from crud_db import ajouter_voiture
 
-connexion = connecter_db()
-print("Connexion réussie via config.json")
-connexion.close()
-print("Connexion fermée")
+v1 = Voiture("BMW", "X5", 2022, 50000)
+v2 = Voiture("Audi", "A4", 2021, 30000)
+
+ajouter_voiture(v1)
+ajouter_voiture(v2)
